@@ -9,4 +9,4 @@ What I learned: I learned that the value attribute sets the starting value of an
 In practical 3, the practical3.js calculation reads this value when the table button is clicked.
 Changing the default value affects the displayed input and the table result without changing the JavaScript calculation itself.
 
-GitHub Link: https://github.com/Preyas-ce/WTF-Practicals.git
+GitHub Link: https://github.com/Dhruvit-Ramani/WTF_Practicals
